@@ -1,0 +1,22 @@
+{
+  "ejecutivos": {
+    "DAVILLALVA":   { "nombre_completo": "D. Villalva",  "plaza": "GUAYAQUIL" },
+    "NSALVATIERRA": { "nombre_completo": "N. Salvatierra", "plaza": "GUAYAQUIL" },
+    "RSALVATIERRA": { "nombre_completo": "R. Salvatierra", "plaza": "GUAYAQUIL" },
+    "LPALACIOS":    { "nombre_completo": "L. Palacios",   "plaza": "GUAYAQUIL" },
+    "KVERA":        { "nombre_completo": "K. Vera",       "plaza": "GUAYAQUIL" },
+    "JCORDERO":     { "nombre_completo": "J. Cordero",    "plaza": "GUAYAQUIL" },
+    "LCACAO":       { "nombre_completo": "L. Cacao",      "plaza": "GUAYAQUIL" },
+    "TCALDERON":    { "nombre_completo": "T. Calderón",   "plaza": "GUAYAQUIL" },
+    "JTERRERO":     { "nombre_completo": "J. Terrero",    "plaza": "GUAYAQUIL" },
+    "AMPEREZ":      { "nombre_completo": "A. Pérez",   "plaza": "QUITO" },
+    "OGUERRA":      { "nombre_completo": "O. Guerra",     "plaza": "QUITO" },
+    "ABARROYO":     { "nombre_completo": "A. Arroyo",    "plaza": "QUITO" },
+    "ECANAR":       { "nombre_completo": "E. Cañar",      "plaza": "QUITO" },
+    "KACOSTA":      { "nombre_completo": "K. Acosta",     "plaza": "QUITO" },
+    "YLOACHAMIN":   { "nombre_completo": "Y. Loachamín",  "plaza": "QUITO" },
+    "EAJACOME":     { "nombre_completo": "E. Jacome",    "plaza": "QUITO" },
+    "DJRAMIREZ":    { "nombre_completo": "D. Ramírez", "plaza": "QUITO" }
+  },
+  "plazas": ["GUAYAQUIL", "QUITO"]
+}
